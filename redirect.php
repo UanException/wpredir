@@ -8,7 +8,7 @@
  * @link https://github.com/intervia/wpredir
  * 
  * 1.- Edit wp-config.php and add to the beginning:
- * $_oldir = 'shop';
+ * $_oldir = 'shop'; //change shop to your directory name
  * incluce "redirect.php";
  * 
  * 2.- Upload this file to your WP root
